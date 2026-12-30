@@ -1,0 +1,17 @@
+name = "Finn"
+version = "1.0.0"
+defaultTargets = ["Finn", "RegistrySolution"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "Finn"
+
+[[lean_lib]]
+name = "RegistryChallenge"
+
+[[lean_lib]]
+name = "RegistrySolution"

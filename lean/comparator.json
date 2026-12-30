@@ -1,0 +1,18 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "enable_nanoda": true,
+  "theorem_names": [
+    "Finn.Reference.lemma4",
+    "Finn.Reference.lemma8_eLpNorm",
+    "Finn.Reference.lemma8_explicit",
+    "Finn.Reference.lemma8_projected",
+    "Finn.Reference.lemma9"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

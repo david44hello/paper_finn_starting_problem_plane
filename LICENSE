@@ -1,0 +1,4 @@
+Copyright (C) Dave Goel 2026–now. All rights reserved.
+
+This applies to the paper (`paper/`) and to the original Lean code and documentation (`lean/`).
+The portions of `lean/Finn/FixedPoint.lean` adapted from Formal Papers retain their original third-party terms; see `lean/third_party/formal-papers/LICENSE`.
